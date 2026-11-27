@@ -57,6 +57,9 @@ ninja.data = [{
           section: "News",},{id: "news-this-semester-hamza-started-his-phd-and-guilherme-joined-as-a-postdoc-welcome",
           title: 'This semester, Hamza started his PhD and Guilherme joined as a postdoc. Welcome!!...',
           description: "",
+          section: "News",},{id: "news-danny-s-paper-with-the-jaeger-lab-at-uchicago-on-multi-body-nonreciprocity-in-acoustically-levitated-crystals-is-out-now-on-arxiv",
+          title: 'Danny’s paper with the Jaeger lab at UChicago on multi-body nonreciprocity in acoustically...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
