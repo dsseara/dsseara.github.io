@@ -19,7 +19,7 @@ Thus, we pursue *curiosity-driven engineering*.
 
 ### We embrace interdisciplinarity
 
-From [biodiversity loss](https://www.science.org/content/article/landmark-analysis-documents-alarming-global-decline-nature) to [climate change](https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/) to rapidly advancing AI, the issues facing our world do not respect disciplinary boundaries.
+From [biodiversity loss](https://en.wikipedia.org/wiki/Holocene_extinction) to [climate change](https://www.ipcc.ch) to rapidly [advancing artifical intelligence](https://zenodo.org/records/22737751), the issues facing our world do not respect disciplinary boundaries.
 We actively seek collaborations across engineering, physics, biology, sociology, mathematics, and data science, with the knowledge that breakthroughs stem from diverse expertise.
 
 ### We reject the separation of theory and experiment
