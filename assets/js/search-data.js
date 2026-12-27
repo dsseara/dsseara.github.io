@@ -60,6 +60,9 @@ ninja.data = [{
           section: "News",},{id: "news-danny-s-paper-with-the-jaeger-lab-at-uchicago-on-multi-body-nonreciprocity-in-acoustically-levitated-crystals-is-out-now-on-arxiv",
           title: 'Danny’s paper with the Jaeger lab at UChicago on multi-body nonreciprocity in acoustically...',
           description: "",
+          section: "News",},{id: "news-danny-s-paper-with-the-giulia-garcia-lorenzana-and-vincenzo-vitelli-on-the-impacts-of-motility-on-biodiversity-is-out-now-on-arxiv",
+          title: 'Danny’s paper with the Giulia Garcia Lorenzana and Vincenzo Vitelli on the impacts...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
