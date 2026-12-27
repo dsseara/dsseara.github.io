@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Danny's paper with the Giulia Garcia Lorenzana and Vincenzo Vitelli on the impacts of motility on biodiversity is out now on [arXiv](https://arxiv.org/abs/2612.35282)!
+Danny's paper with the [Giulia Garcia Lorenzana](https://giulialorenzana.github.io) and [Vincenzo Vitelli](https://home.uchicago.edu/~vitelli/index.html) on the impacts of motility on biodiversity is out now on [arXiv](https://arxiv.org/abs/2612.35282)!
